@@ -1,0 +1,53 @@
+{
+  "name": "dsh-viral-radar",
+  "version": "0.1.0",
+  "description": "Cross-platform viral content radar skill for DSH: scan, score, tear down and replicate trending content across 13 Chinese platforms. 全平台爆款内容监控雷达技能：扫描、打分、拆解、复刻 13 个中文平台的热点内容。",
+  "license": "MIT",
+  "type": "module",
+  "main": "./index.js",
+  "icon": "icon.svg",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "skill",
+    "viral-content",
+    "hotspot",
+    "content-radar",
+    "bilibili",
+    "douyin"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "node": ">=20",
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "^4.2.0",
+    "@deepseek-ai/dsh-skill": "^0.3.0-rc.1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xiaciyiding24/dsh-viral-radar.git"
+  },
+  "homepage": "https://github.com/xiaciyiding24/dsh-viral-radar#readme"
+}

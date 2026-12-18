@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Viral content radar",
+    "description": "Adds a viral-content-radar skill that scans trending posts and videos across 13 Chinese platforms (Bilibili, Douyin, Kuaishou, Weibo, Zhihu, Toutiao, Xigua, WeChat Official Accounts, Xiaohongshu, Meipian, Baijiahao, Tieba, WeChat Channels), deduplicates and scores candidates with a five-dimension model, tears down why each hit went viral from sampled comments and danmaku, then produces differentiated remakes (copy, video scripts, image prompts) and keeps a long-term watchlist with publish-result feedback. The skill is invoked when you ask what is trending, why something went viral, or to replicate a hit post; it reads public platform data with existing tools and spends extra model requests and web fetches while running. No API key is needed, and an unreachable platform channel degrades gracefully with a declaration in the report.",
+    "detail": "docs/DETAIL.md"
+  }
+}
