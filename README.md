@@ -1,6 +1,6 @@
 # dsh-viral-radar
 
-**GitHub / GitHub**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-viral-radar/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-viral-radar/releases/download/v0.1.0/dsh-viral-radar-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-viral-radar/releases/tag/v0.1.0)
+**Project links / 项目入口**: [Star this repository / 点 Star](https://github.com/xiaciyiding24/dsh-viral-radar/stargazers) · [Download release package / 下载插件包](https://github.com/xiaciyiding24/dsh-viral-radar/releases/download/v0.1.0/dsh-viral-radar-0.1.0.tgz) · [Release notes / 版本说明](https://github.com/xiaciyiding24/dsh-viral-radar/releases/tag/v0.1.0)
 
 
 Cross-platform viral content radar for DeepSeek Harness — one skill that answers **what is trending, why it went viral, and whether you can replicate it**.
